@@ -1,6 +1,6 @@
 # MAX Mini App
 
-Современный Mini App для MAX Messenger на React 19 + Vite + JavaScript + Tailwind CSS.
+Mini App для MAX Messenger на React 19 + Vite + JavaScript + Tailwind CSS.
 
 ## Быстрый старт
 
